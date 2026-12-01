@@ -1445,7 +1445,7 @@ if __name__ == "__main__":
     )
 
     manager = RecordingManager(
-        stream_url="http://homeassistant.local:8080/stream.m3u8",
+        stream_url=os.environ.get("STREAM_URL", "http://homeassistant.local:8080/stream.m3u8"),
         recordings_path="./test_recordings",
         pre_roll=6,
         post_roll=5,

@@ -12,10 +12,10 @@ Home Assistant add-on for motion detection and recording from HLS camera streams
 |------------|----------|------------|---------------|
 | **Production** | Raspberry Pi 4 (Home Assistant OS) | Alpine (via `BUILD_FROM`) | bashio (config.yaml) |
 | **Development** | macOS (local-test/) | Debian (python:3.11-slim) | Environment variables (.env) |
-| **Production since 2026-10-15** | hypervisor VM `seccam` (Debian 13, systemd) | — | `/etc/seccam/seccam.env` — see `deploy/README.md` |
+| **Production since 2026-10-15** | Dedicated VM `seccam` (Debian 13, systemd) | — | `/etc/seccam/seccam.env` — see `deploy/README.md` |
 
 The HA add-on is stopped (`boot: manual`) and kept as rollback. Deploy with
-`deploy/install-vm.sh`; recordings live on the NAS of nas-host (SMB). Tune the
+`deploy/install-vm.sh`; recordings live on a NAS share (SMB). Tune the
 detector against real footage with `tools/replay.py` before deploying.
 
 ## Architecture

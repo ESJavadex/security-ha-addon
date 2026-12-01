@@ -31,3 +31,7 @@ Thumbs.db
 *.ts
 *.jpg
 !security-camera/*.jpg
+
+# SMB share: real paths and allowed hosts
+deploy/smb/.env
+deploy/smb/secrets/

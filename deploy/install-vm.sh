@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Deploy the seccam code to the VM (VM on hypervisor). Run from the repo root on the Mac:
+# Deploy the seccam code to the VM (the `seccam` VM). Run from the repo root on the Mac:
 #   deploy/install-vm.sh [ssh-host]   (default host alias: seccam)
 set -euo pipefail
 HOST="${1:-seccam}"
